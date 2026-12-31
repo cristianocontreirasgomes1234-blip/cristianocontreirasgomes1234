@@ -1,4 +1,3 @@
-
 import choice_password
 import os
 import time
@@ -16,7 +15,7 @@ while True:
   print('5. Exit\n')
 
   try: 
-       opcao = int(input('Digit the number of the desired option: '))
+       opcao = int(input('\nDigit the number of the desired option: '))
   except ValueError:
        print('\nInvalid option! Please enter a valid number.\n')
        time.sleep(2)
@@ -24,40 +23,42 @@ while True:
   
   if opcao == 1 :
      os.system('cls')
+     qtd = choice_password.count()
      print('\nGenerating password with all characters...\n')
      time.sleep(2)
   
-     print('\nPassword generated: ', choice_password.All_generate_password())
+     print('\nPassword generated: ', choice_password.All_generate_password(qtd))
      input('\nPress Enter to continue...')
   
   elif opcao == 2 :
      os.system('cls')
+     qtd = choice_password.count()
      print('\nGenerating password with digits...\n')
      time.sleep(2)
   
-     print('\nPassword generated: ', choice_password.generate_password_with_digits())
+     print('\nPassword generated: ', choice_password.generate_password_with_digits(qtd))
      input('\nPress Enter to continue...')
   
   elif opcao == 3 :
      os.system('cls')
+     qtd = choice_password.count()
      print('\nGenerating password with letters...\n')
      time.sleep(2)
   
-     print('\nPassword generated: ', choice_password.generate_password_with_letters())
+     print('\nPassword generated: ', choice_password.generate_password_with_letters(qtd))
      input('\nPress Enter to continue...')
   
   elif opcao == 4 :
      os.system('cls')
+     qtd = choice_password.count()
      print('\nGenerating password with digits and letters...\n')
      time.sleep(2)
   
-     print('\nPassword generated: ', choice_password.generate_password_with_digits_and_letters())
+     print('\nPassword generated: ', choice_password.generate_password_with_digits_and_letters(qtd))
      input('\nPress Enter to continue...')
   
   elif opcao == 5 :
      os.system('cls')
      print('\nExiting the program...\n')
      time.sleep(2)
-     break
-  
-  
+     break  
