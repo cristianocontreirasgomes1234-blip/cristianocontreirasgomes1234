@@ -2,7 +2,7 @@
 import secrets
 import string
 
-def All_generate_password():
+def All_generate_password(qtd):
 
     characters =  {
       
@@ -14,11 +14,11 @@ def All_generate_password():
 
     generate_password= characters['digits'] + characters['letters'] + characters['symbols']
 
-    create_password = ''.join(secrets.choice(generate_password) for i in range(15))
+    create_password = ''.join(secrets.choice(generate_password) for i in range(qtd))
 
     return create_password
 
-def generate_password_with_digits():
+def generate_password_with_digits(qtd):
     characters =  {
       
       'digits': string.digits,
@@ -29,11 +29,11 @@ def generate_password_with_digits():
 
     generate_password= characters['digits']
 
-    create_password = ''.join(secrets.choice(generate_password) for i in range(15))
+    create_password = ''.join(secrets.choice(generate_password) for i in range(qtd))
 
     return create_password
 
-def generate_password_with_letters():
+def generate_password_with_letters(qtd):
     characters =  {
       
       'digits': string.digits,
@@ -44,11 +44,11 @@ def generate_password_with_letters():
 
     generate_password= characters['letters']
 
-    create_password = ''.join(secrets.choice(generate_password) for i in range(15))
+    create_password = ''.join(secrets.choice(generate_password) for i in range(qtd))
 
     return create_password
 
-def generate_password_with_digits_and_letters():
+def generate_password_with_digits_and_letters(qtd):
     characters =  {
       
       'digits': string.digits,
@@ -59,7 +59,7 @@ def generate_password_with_digits_and_letters():
 
     generate_password= characters['digits'] + characters['letters']
 
-    create_password = ''.join(secrets.choice(generate_password) for i in range(15))
+    create_password = ''.join(secrets.choice(generate_password) for i in range(qtd))
 
     return create_password
 
